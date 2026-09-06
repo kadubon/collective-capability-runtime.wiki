@@ -4,6 +4,15 @@
 
 CCR does not run an LLM, claim real artificial superintelligence, or turn a provider report into authority. It provides local and distributed coordination primitives that an agent, tool, or human can use to produce and review structured work.
 
+## v1.7.0: adaptive phase optimization
+
+The [Phase Optimizer](Phase-Optimizer) adds budget-constrained intervention
+selection, approved HTTP execution, independent signed feedback, and
+resource-matched holdout evaluation. Shared SQLite/PostgreSQL control preserves
+approvals, reservations, and fencing across workers. Existing phase admission
+rules remain unchanged. Implementation validation is separate from real-world
+performance improvement, which has not been established.
+
 ## The central principle
 
 More agents, more text, more packets, or more agreement do not automatically create verified progress. CCR treats a result as useful only within a declared scope, with preserved provenance, verification, resource constraints, and unresolved obligations.

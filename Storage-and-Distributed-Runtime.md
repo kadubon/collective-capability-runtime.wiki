@@ -50,3 +50,10 @@ Events carry CloudEvents-compatible fields, a locally generated W3C `traceparent
 Distributed coordination improves availability and throughput; it does not change the evidentiary rules. A queued task is not an accepted result, a completed task is not automatically settled, and at-least-once delivery is not exactly-once execution.
 
 For the local object model, see [Core Concepts and Status](Core-Concepts-and-Status). For side effects, see [Operations and Authority](Operations-and-Authority).
+
+## Phase optimizer in v1.7.0
+
+See [Phase Optimizer](Phase-Optimizer) for shared transactional control,
+approval-bound dispatch, signed reconciliation of unknown outcomes, and
+preregistered resource-matched evaluation. Optimizer control state is authoritative
+in the selected shared database; exported JSON retains audit snapshots.

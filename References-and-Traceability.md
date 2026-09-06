@@ -30,3 +30,10 @@ CCR can optionally interoperate with [Percolation Inversion Compiler](https://gi
 ## Release and version context
 
 The source tree described when this wiki was prepared declares CCR version `1.6.0` in `pyproject.toml`. CLI commands and registered JSON schemas are the public contract; the Python API is described by the project as semi-stable. For a deployment, pin and record the exact release or commit that supplies the runtime and its schemas.
+
+## Phase optimizer in v1.7.0
+
+See [Phase Optimizer](Phase-Optimizer) for shared transactional control,
+approval-bound dispatch, signed reconciliation of unknown outcomes, and
+preregistered resource-matched evaluation. Optimizer control state is authoritative
+in the selected shared database; exported JSON retains audit snapshots.

@@ -58,3 +58,10 @@ CCR can assemble local orchestration artifacts such as an effective graph, phase
 Phase formation is iterative: create or repair a packet, obtain verifier evidence, preserve residuals, compare against a baseline, then form a new diagnostic. Candidate-only evidence, duplicate mass, and raw packet count do not add positive phase contribution.
 
 For external checker reports, see [Providers and PIC Interoperability](Providers-and-PIC-Interoperability). For the scientific limits of this measurement, see [Scope, Security, and Non-Claims](Scope-Security-and-Non-Claims).
+
+## Phase optimizer in v1.7.0
+
+See [Phase Optimizer](Phase-Optimizer) for shared transactional control,
+approval-bound dispatch, signed reconciliation of unknown outcomes, and
+preregistered resource-matched evaluation. Optimizer control state is authoritative
+in the selected shared database; exported JSON retains audit snapshots.

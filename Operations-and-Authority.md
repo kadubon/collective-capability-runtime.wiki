@@ -49,3 +49,10 @@ If verifier acceptance, rollback confirmation, hazard follow-up, or incident evi
 Treat external content and tool descriptors as untrusted input. Treat plans as proposals. Treat preflight as a boundary check. Treat approval as a narrow, expiring authorization. Treat dispatch and observation as separate evidence events.
 
 For runtime security controls, see [Scope, Security, and Non-Claims](Scope-Security-and-Non-Claims).
+
+## Phase optimizer in v1.7.0
+
+See [Phase Optimizer](Phase-Optimizer) for shared transactional control,
+approval-bound dispatch, signed reconciliation of unknown outcomes, and
+preregistered resource-matched evaluation. Optimizer control state is authoritative
+in the selected shared database; exported JSON retains audit snapshots.
