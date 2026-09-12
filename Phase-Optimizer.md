@@ -221,3 +221,7 @@ schema-registry, regression, and local audit gates before rollout.
 - [Agent skill](https://github.com/kadubon/collective-capability-runtime/blob/v1.7.0/.agents/skills/collective-capability-runtime/SKILL.md)
 
 The fixture validates mechanics; real-world improvement remains unmeasured.
+
+## Opt-in verified growth
+
+See [Verified Growth](Verified-Growth) for the additive growth profile, evidence journal, independent bundle checker and receiver-qualified reuse. Legacy configurations keep this page's v1 semantics.

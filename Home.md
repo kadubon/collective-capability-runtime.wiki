@@ -77,3 +77,7 @@ These commands create or inspect local artifacts. They do not call a provider or
 - Reviewing limitations and security posture: [Scope, Security, and Non-Claims](Scope-Security-and-Non-Claims)
 
 See [References and Traceability](References-and-Traceability) for the implementation documents behind this wiki.
+
+## Verified growth in 1.8.0
+
+[Verified Growth](Verified-Growth) adds explicit opt-in service accounting and bounded preparation, verification and reuse allocation. The page links the implementation and separate publication receipts; it does not claim empirical acceleration.

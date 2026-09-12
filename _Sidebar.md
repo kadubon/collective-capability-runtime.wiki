@@ -10,6 +10,7 @@
 - [Workcells, Tasks, and Residuals](Workcells-Tasks-and-Residuals)
 - [Measurement and Phase Formation](Measurement-and-Phase-Formation)
 - [Phase Optimizer (v1.7.0)](Phase-Optimizer)
+- [Verified Growth (v1.8.0)](Verified-Growth)
 - [Providers and PIC Interoperability](Providers-and-PIC-Interoperability)
 
 ### Safety and operations
