@@ -37,3 +37,7 @@ See [Phase Optimizer](Phase-Optimizer) for shared transactional control,
 approval-bound dispatch, signed reconciliation of unknown outcomes, and
 preregistered resource-matched evaluation. Optimizer control state is authoritative
 in the selected shared database; exported JSON retains audit snapshots.
+
+## Verified growth release 1.8.0
+
+The current additive release is [1.8.0](https://github.com/kadubon/collective-capability-runtime/releases/tag/v1.8.0). See [Verified Growth](Verified-Growth) for public-index installation receipts, exact distribution hashes, and the distinction between finite software validation and empirical acceleration.

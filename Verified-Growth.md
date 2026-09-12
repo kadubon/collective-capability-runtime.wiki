@@ -7,7 +7,7 @@ python -m pip install 'collective-capability-runtime[optimizer]==1.8.0'
 ccr optimizer growth-example --json
 ```
 
-Use the installation command only after the public release receipt below is confirmed. The offline command uses a temporary synthetic store and ephemeral signing keys. It executes formation through the workcell protocol, independent arithmetic checks, receiver transfer, two distinct service uses of one asset, training updates and a frozen comparison. It also executes legacy, immediate-output, verifier-investment and adverse-cost references. No provider is contacted.
+The offline command uses a temporary synthetic store and ephemeral signing keys. It executes formation through the workcell protocol, independent arithmetic checks, receiver transfer, two distinct service uses of one asset, training updates and a frozen comparison. It also executes legacy, immediate-output, verifier-investment and adverse-cost references. No provider is contacted.
 
 ## Evidence and planning boundaries
 
@@ -23,13 +23,16 @@ The bounded domain is 64 actions, 128 registered bundles, 16 joint scenarios and
 
 ## Canonical documentation
 
-- [Growth accounting, allocation, receiver lifecycle and migration](https://github.com/kadubon/collective-capability-runtime/blob/72b7bda/docs/verified-growth.md)
-- [Pinned CAIT/VEK/ALT evidence interchange](https://github.com/kadubon/collective-capability-runtime/blob/72b7bda/docs/verified-growth-interchange.md)
-- [Validation and publication receipts](https://github.com/kadubon/collective-capability-runtime/blob/72b7bda/docs/verified-growth-validation.md)
+- [Growth accounting, allocation, receiver lifecycle and migration](https://github.com/kadubon/collective-capability-runtime/blob/main/docs/verified-growth.md)
+- [Pinned CAIT/VEK/ALT evidence interchange](https://github.com/kadubon/collective-capability-runtime/blob/main/docs/verified-growth-interchange.md)
+- [Validation and publication receipts](https://github.com/kadubon/collective-capability-runtime/blob/main/docs/verified-growth-validation.md)
 - [Legacy phase optimizer](Phase-Optimizer)
 
-## Publication status
+## Verified publication
 
-The implementation is submitted in [PR #5](https://github.com/kadubon/collective-capability-runtime/pull/5). The owner-authorized GitGuardian review classified the disposable database fixture as a test credential, and the fresh PR security check passed. Merge remains pending CI runner allocation and successful tests. No 1.8.0 release or PyPI publication has occurred. Public-index installation must be confirmed separately before treating 1.8.0 as released.
+[CCR 1.8.0](https://github.com/kadubon/collective-capability-runtime/releases/tag/v1.8.0) is published on [public PyPI](https://pypi.org/project/collective-capability-runtime/1.8.0/). PR #5 merged normally at `1591e88e3b05f9b5fb06b2d0c749aad8bc0909be`. CI passed across Python 3.10–3.14 and Linux/macOS/Windows, including disposable PostgreSQL. The release suite passed 270 tests with one non-applicable DSN skip, and its safety statement gate reached 91.01%.
 
+[Publish run 34724978585, attempt 1](https://github.com/kadubon/collective-capability-runtime/actions/runs/34724978585) successfully built once, attached the same distributions and SHA256SUMS, and published through the existing Trusted Publisher. A fresh Windows/Python 3.13.5 environment outside checkout installed exact 1.8.0 from the public index with cache disabled. Base, optimizer and distributed stages passed imports, origins, dependency checks and legacy/new offline scenarios. Both public distribution hashes match GitHub assets and the build manifest; both Sigstore attestations verify repository, tag, source commit, workflow run/attempt and the pypi environment.
+
+The [validation record](https://github.com/kadubon/collective-capability-runtime/blob/main/docs/verified-growth-validation.md) and [machine-readable hashes and receipts](https://github.com/kadubon/collective-capability-runtime/blob/main/docs/verified-growth-release-1.8.0.json) are post-publication documentation; they do not alter the tagged source or distributions. Installed SQLite tests do not replace the separate PostgreSQL CI evidence.
 No external empirical collective-intelligence acceleration experiment was performed for this release. The implementation supports evidence-bound coordination, bounded planning, qualified reuse, and reproducible software-level testing. It does not establish causal endogenous capability reproduction, AGI/ASI, indefinite growth, or correctness outside the declared evidence and model boundaries.
