@@ -30,6 +30,6 @@ The bounded domain is 64 actions, 128 registered bundles, 16 joint scenarios and
 
 ## Publication status
 
-The implementation is submitted in [PR #5](https://github.com/kadubon/collective-capability-runtime/pull/5). Merge is pending CI and the normal GitGuardian review of a removed disposable database fixture. No 1.8.0 release or PyPI publication has occurred. Public-index installation must be confirmed separately before treating 1.8.0 as released.
+The implementation is submitted in [PR #5](https://github.com/kadubon/collective-capability-runtime/pull/5). The owner-authorized GitGuardian review classified the disposable database fixture as a test credential, and the fresh PR security check passed. Merge remains pending CI runner allocation and successful tests. No 1.8.0 release or PyPI publication has occurred. Public-index installation must be confirmed separately before treating 1.8.0 as released.
 
 No external empirical collective-intelligence acceleration experiment was performed for this release. The implementation supports evidence-bound coordination, bounded planning, qualified reuse, and reproducible software-level testing. It does not establish causal endogenous capability reproduction, AGI/ASI, indefinite growth, or correctness outside the declared evidence and model boundaries.
