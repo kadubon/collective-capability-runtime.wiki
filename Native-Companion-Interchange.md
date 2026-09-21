@@ -1,6 +1,6 @@
-# Native companion interchange — development status
+# Native companion interchange — 1.9.0 review candidate
 
-Phase 2 is under qualification in [CCR pull request #7](https://github.com/kadubon/collective-capability-runtime/pull/7).
+Phase 2 is ready for review in [CCR pull request #7](https://github.com/kadubon/collective-capability-runtime/pull/7).
 It has not been released as CCR 1.9.0. The existing published 1.8.0 contracts and
 installation instructions remain unchanged.
 
@@ -24,21 +24,26 @@ historical asset; after a signed withdrawal, reconciliation changes the next
 eligible action to review without changing the past totals. Actual SQLite and
 PostgreSQL contention tests admit and create the task at most once.
 
-The continuation at [ae551c1](https://github.com/kadubon/collective-capability-runtime/commit/ae551c14c20d6ea644ac11d38c8cfbce9a73874a)
-passed 70 native tests with real PostgreSQL and no skips. Every native module
-passed 95% statement / 90% branch coverage gates (aggregate 98.32% / 96.27%).
-The base suite passed 290 tests with 51 optional-environment skips. A local
-built wheel passed legacy and native checks outside the checkout with network
-connections forbidden; this is not public-PyPI installation verification.
+The candidate at [a0f8ae0](https://github.com/kadubon/collective-capability-runtime/commit/a0f8ae0b50208437ccfcc7e742bf172a58bf00f6)
+adds mandatory source clocks and scoped CPCF checks. Its implementation passed
+85 native tests with real PostgreSQL and no skips. Every native module passed
+95% statement / 90% branch coverage gates (aggregate 98.48% / 96.59%). A locally
+built 1.9.0 candidate passed legacy and native checks outside the checkout with
+network connections forbidden; this is not public-PyPI installation verification.
 
 Host expiry is checked through reservation, lease, signed-result receipt and
 historical replay. Late results keep costs without gaining qualification.
-Producer-clock-to-UTC mapping and complete CPCF task/effect qualification still
-remain implementation gaps; the branch is not ready for release.
+Each actionable ALT/VEK/CPCF contract requires an exact registered UTC clock.
+Execution, cleanup, evidence availability and historical receipt are checked
+separately. CPCF binds the frozen task, native action/capability and host verifier;
+its effects remain model-only. Unmapped lifecycle, inherited-history, verifier
+separation and host-effect requirements fail closed within the documented subset.
+The integrated example explicitly advances simulated time over real transactions
+and freshly checks changed serial native problems with cleanup gaps.
 
 See the [canonical development guide](https://github.com/kadubon/collective-capability-runtime/blob/codex/ccr-native-interchange-phase2/docs/native-interchange.md)
 for implemented commands, pinned optional dependencies, supported subsets and
-authority boundaries, and the [qualification record](https://github.com/kadubon/collective-capability-runtime/blob/codex/ccr-native-interchange-phase2/docs/native-interchange-development.md)
+authority boundaries, and the [qualification record](https://github.com/kadubon/collective-capability-runtime/blob/codex/ccr-native-interchange-phase2/docs/native-interchange-validation.md)
 for current checks and remaining work. These links intentionally point to the
 development branch until normal review and merge are complete.
 
