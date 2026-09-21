@@ -14,7 +14,7 @@ inspect -> project -> independently check -> stage -> explicitly admit
 | Companion | Exercised synthetic behavior |
 | --- | --- |
 | ALT 0.5.0 | Receiver-bound formation, signed transfer qualification and four distinct services retaining one asset |
-| VEK 1.3.0 | Checked serial verification work; a negative result completes verification without capability service credit |
+| VEK 1.3.0 | Checked serial verification work; signed positive/negative activation and completion prerequisites govern later eligibility without capability service credit |
 | CAIT 0.2.0 | Original signed CCR source accounting reconciles without adding repeated reward or stock; qualified loss enables funded review |
 | CPCF 1.0.1 | Maintained public-facade checking, observable root proposal and subsequent replanning from registered signed observations |
 
@@ -23,6 +23,18 @@ consume sixteen declared synthetic cost units. Four service events retain one
 historical asset; after a signed withdrawal, reconciliation changes the next
 eligible action to review without changing the past totals. Actual SQLite and
 PostgreSQL contention tests admit and create the task at most once.
+
+The continuation at [ae551c1](https://github.com/kadubon/collective-capability-runtime/commit/ae551c14c20d6ea644ac11d38c8cfbce9a73874a)
+passed 70 native tests with real PostgreSQL and no skips. Every native module
+passed 95% statement / 90% branch coverage gates (aggregate 98.32% / 96.27%).
+The base suite passed 290 tests with 51 optional-environment skips. A local
+built wheel passed legacy and native checks outside the checkout with network
+connections forbidden; this is not public-PyPI installation verification.
+
+Host expiry is checked through reservation, lease, signed-result receipt and
+historical replay. Late results keep costs without gaining qualification.
+Producer-clock-to-UTC mapping and complete CPCF task/effect qualification still
+remain implementation gaps; the branch is not ready for release.
 
 See the [canonical development guide](https://github.com/kadubon/collective-capability-runtime/blob/codex/ccr-native-interchange-phase2/docs/native-interchange.md)
 for implemented commands, pinned optional dependencies, supported subsets and
