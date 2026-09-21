@@ -1,10 +1,9 @@
-# Native companion interchange — 1.9.0 review candidate
+# Native companion interchange — 1.9.0
 
-Phase 2 is ready for review in [CCR pull request #7](https://github.com/kadubon/collective-capability-runtime/pull/7).
-It has not been released as CCR 1.9.0. The existing published 1.8.0 contracts and
-installation instructions remain unchanged.
+Phase 2 is released in [CCR 1.9.0](https://github.com/kadubon/collective-capability-runtime/releases/tag/v1.9.0), following [PR #7](https://github.com/kadubon/collective-capability-runtime/pull/7).
+The existing 1.8.0 contracts and signing bytes remain compatible.
 
-The development path is:
+The runtime path is:
 
 ```text
 inspect -> project -> independently check -> stage -> explicitly admit
@@ -24,12 +23,14 @@ historical asset; after a signed withdrawal, reconciliation changes the next
 eligible action to review without changing the past totals. Actual SQLite and
 PostgreSQL contention tests admit and create the task at most once.
 
-The candidate at [a0f8ae0](https://github.com/kadubon/collective-capability-runtime/commit/a0f8ae0b50208437ccfcc7e742bf172a58bf00f6)
-adds mandatory source clocks and scoped CPCF checks. Its implementation passed
-85 native tests with real PostgreSQL and no skips. Every native module passed
-95% statement / 90% branch coverage gates (aggregate 98.48% / 96.59%). A locally
-built 1.9.0 candidate passed legacy and native checks outside the checkout with
-network connections forbidden; this is not public-PyPI installation verification.
+The released merge commit is `dd6bf2defbbec9ce192b05da7ae2ccbd3b261b4d`.
+Qualification passed 85 native tests with real PostgreSQL and no skips.
+Every native module passed 95% statement / 90% branch gates (aggregate 98.48% / 96.61%).
+The [publication workflow](https://github.com/kadubon/collective-capability-runtime/actions/runs/35618957612)
+passed all build, protected Trusted Publishing and release-asset jobs.
+Public PyPI wheel and sdist hashes match both qualified Actions outputs and GitHub Release assets.
+Fresh no-cache public-PyPI installation passed legacy and native offline runtime checks,
+including independent projection, replay, reconciliation and rejected-input nonmutation.
 
 Host expiry is checked through reservation, lease, signed-result receipt and
 historical replay. Late results keep costs without gaining qualification.
@@ -41,11 +42,10 @@ separation and host-effect requirements fail closed within the documented subset
 The integrated example explicitly advances simulated time over real transactions
 and freshly checks changed serial native problems with cleanup gaps.
 
-See the [canonical development guide](https://github.com/kadubon/collective-capability-runtime/blob/codex/ccr-native-interchange-phase2/docs/native-interchange.md)
+See the [canonical guide](https://github.com/kadubon/collective-capability-runtime/blob/v1.9.0/docs/native-interchange.md)
 for implemented commands, pinned optional dependencies, supported subsets and
-authority boundaries, and the [qualification record](https://github.com/kadubon/collective-capability-runtime/blob/codex/ccr-native-interchange-phase2/docs/native-interchange-validation.md)
-for current checks and remaining work. These links intentionally point to the
-development branch until normal review and merge are complete.
+authority boundaries, and the [qualification record](https://github.com/kadubon/collective-capability-runtime/blob/v1.9.0/docs/native-interchange-validation.md)
+for build-time checks. The release contains the post-publication verification receipts.
 
 Native checker acceptance, hashes, accounting totals and forecasts do not grant
 receiver eligibility, observed capacity, settlement or execution authority.
@@ -54,6 +54,8 @@ signatures separately. CPCF continuation guarantees are not transferred.
 The examples are software conformance evidence, not empirical acceleration,
 causal identification or production observations. OAWM completion is not assumed.
 
-No Phase 2 GitHub Release, protected PyPI publication or fresh public-PyPI install
-verification has been completed. Review, compatibility and release qualification
-remain required; no prior CPCF waiver applies.
+[Public installation](https://pypi.org/project/collective-capability-runtime/1.9.0/) and exact artifact verification are complete.
+Both available PyPI Publish attestations passed Sigstore verification against the repository identity;
+workflow, tag, commit and subject digests were checked. Publisher metadata leaves its environment
+constraint unspecified; the verified signing certificates record `pypi`. This is publish attestation
+evidence, not an additional SLSA build-provenance claim. No prior CPCF waiver was used.
