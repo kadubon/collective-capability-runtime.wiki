@@ -12,6 +12,7 @@
 - [Phase Optimizer (v1.7.0)](Phase-Optimizer)
 - [Verified Growth (v1.8.0)](Verified-Growth)
 - [Providers and PIC Interoperability](Providers-and-PIC-Interoperability)
+- [Native Companion Interchange (development)](Native-Companion-Interchange)
 
 ### Safety and operations
 
